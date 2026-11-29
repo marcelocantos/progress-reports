@@ -179,6 +179,9 @@ repos:
     - hms2/tools/oracle/evidence/**
     - hms2/tools/transpiler/portsets/**
     - hms2/tools/transpiler/generated/**
+    - hms2/tools/transpiler/Hms.Vcl/*.g.cs
+    - hms2/tools/transpiler/pas2cs/borland-units.json
+    - hms2/tools/transpiler/pas2cs/vendor_slices/**
 
   # t3-highlights ships a vendored highlights.c (~151k lines) under a
   # capital-V Vendor directory that the global **/vendor/** glob does not match.
@@ -193,8 +196,12 @@ repos:
   # licenses/ holds generated dependency licence bundles and provenance.
   canticode/orthograph:
     - licenses/**
+    - internal/*/testdata/**
 
   # Generated dependency licence listing.
+  marcelocantos/pigeon:
+    - dist/**
+
   marcelocantos/bullseye:
     - THIRDPARTY.txt
 

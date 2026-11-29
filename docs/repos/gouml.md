@@ -23,12 +23,12 @@ The second landing week made it a measured port. 61 commits ported mindmap, WBS,
 
 | Metric | Value |
 |--------|-------|
-| Weeks active | 3 |
-| Commits | 103 |
+| Weeks active | 4 |
+| Commits | 106 |
 | Human attention | ~3–5 h in the latest week |
 | Traditional equivalent | ~1.0–1.7 months in the latest week |
 | Multiplier | not broken out beyond the weekly tables |
 
 ## Weekly reports
 
-[11-02](../../reports/weekly-report-2026-11-08.md), [11-09](../../reports/weekly-report-2026-11-15.md), [11-16](../../reports/weekly-report-2026-11-22.md)
+[11-02](../../reports/weekly-report-2026-11-08.md), [11-09](../../reports/weekly-report-2026-11-15.md), [11-16](../../reports/weekly-report-2026-11-22.md), [11-23](../../reports/weekly-report-2026-11-29.md)

@@ -21,19 +21,17 @@ v0.34–v0.35 (week ending 1 Nov) brought the relay to Android. ngtcp2 and quict
 ## Highlights
 
 - **protogen: one spec, six targets** — Go, Swift, Kotlin, TypeScript, TLA+, and PlantUML all generated from YAML protocol specs, so a protocol change propagates to every platform, every formal model, and the documentation at once. ([03-22](../../reports/weekly-report-2026-03-22.md))
-- **faultproxy** — a transparent UDP proxy with sequence-aware fault injection that exercises the real protocol stack, including encryption, fragmentation, and retransmission, rather than a mock. ([03-29](../../reports/weekly-report-2026-03-29.md))
 - **Renamed to pigeon, with a unified session protocol** — a 784-line YAML spec covering pairing and session, generating typed state machines in four languages, plus a PlusCal-to-pure-TLA+ rewrite whose channel elimination cut the state space to 121 states verified in under a second. ([04-05](../../reports/weekly-report-2026-04-05.md))
 - **Pure C client with cross-language crypto vectors** — a zero-allocation struct-based C library with an amalgamated two-file distribution, validated against deterministic Go-generated test vectors so every language checks its crypto locally. ([04-12](../../reports/weekly-report-2026-04-12.md))
 - **TLA+ drain-window cutover** — 159K states verified proving that one CUTOVER marker plus a bounded receiver drain gives bounded-loss path switching with no sequence numbering. ([04-19](../../reports/weekly-report-2026-04-19.md))
 - **ngtcp2 QUIC transport for C** — ngtcp2, quictls/openssl, and nghttp3 vendored as submodules behind a `pigeon_transport` vtable over raw QUIC with zero heap allocations in pigeon code. ([04-19](../../reports/weekly-report-2026-04-19.md))
 - **One-time tokens consumed at handshake acceptance** — burning the pairing token at `pair_hello` acceptance rather than ceremony completion closes the window in which two concurrent handshakes both pass the token check. ([04-19](../../reports/weekly-report-2026-04-19.md))
-- **Typed pairing primitives** — `PairingArtifact`, `CredentialStore`, and `PairingHost` replaced jevons' bespoke X25519 and ad-hoc QR JSON, with a single `pigeon pair` subcommand emitting text, JSON, or QR. ([04-26](../../reports/weekly-report-2026-04-26.md))
 - **Multi-channel mux relay** — N clients on one backend via a `Listener`/`Session` API, a four-byte per-client tag, and datagram channel ids carried inside the AEAD envelope, with the 1:1 path preserved by a handshake variant. ([05-03](../../reports/weekly-report-2026-05-03.md))
-- **Wire-format codegen** — four parallel `sprintf` branches across Go and C replaced by `protocol/wireformats.yaml` generating native encoders and decoders in every target language, with cross-language byte vectors kept green. ([05-17](../../reports/weekly-report-2026-05-17.md))
 - **Crypto remediation (v0.26→v0.31)** — the AES-GCM nonce-reuse race fixed and then made unrepresentable by forking per-stream and per-datagram AEAD channels through HKDF diversify labels, plus a ZRTP-style commit-reveal SAS round ending the relay-MitM grind; each fix shipped a failing-then-passing repro under `-race`. ([07-12](../../reports/weekly-report-2026-07-12.md))
 - **A pure-Swift product for iOS consumers** — `PigeonCore` plus corrected SPM linker paths, which is what let orthograph's iPad app consume pigeon as a sibling package for its QR pairing ceremony. ([2026-08-09](../../reports/weekly-report-2026-08-09.md))
 - **Yamux-class L4 on native QUIC streams** — reset unmatched, FIN vs RST, GoAway drain; not an app-level muxer (v0.33.0). ([2026-09-13](../../reports/weekly-report-2026-09-13.md))
 - **Android over ngtcp2 (🎯T66, v0.34–v0.35)** — JNI-owned connection, Kotlin pairing, Pixel Tablet oracle, JitPack AAR, FIN buffered-frame fix. ([11-01](../../reports/weekly-report-2026-11-01.md))
+- **Protocol v2, secure by construction** — a Noise `IKpsk2` handshake implemented once in C, sessions only from handshakes, relay ownership proofs and mutant-paired TLA+ and ProVerif models. ([11-23](../../reports/weekly-report-2026-11-29.md))
 
 ## Standouts
 
@@ -47,12 +45,12 @@ v0.34–v0.35 (week ending 1 Nov) brought the relay to Android. ngtcp2 and quict
 
 | Metric | Value |
 |--------|-------|
-| Weeks active | 20 |
-| Commits | ~429 |
+| Weeks active | 21 |
+| Commits | ~492 |
 | Human attention | ~31–41 h |
 | Traditional equivalent | ~6.1–9.5 months |
 | Multiplier | ~20–95× |
 
 ## Weekly reports
 
-[03-22](../../reports/weekly-report-2026-03-22.md), [03-29](../../reports/weekly-report-2026-03-29.md), [04-05](../../reports/weekly-report-2026-04-05.md), [04-12](../../reports/weekly-report-2026-04-12.md), [04-19](../../reports/weekly-report-2026-04-19.md), [04-26](../../reports/weekly-report-2026-04-26.md), [05-03](../../reports/weekly-report-2026-05-03.md), [05-10](../../reports/weekly-report-2026-05-10.md), [05-17](../../reports/weekly-report-2026-05-17.md), [05-24](../../reports/weekly-report-2026-05-24.md), [05-31](../../reports/weekly-report-2026-05-31.md), [06-07](../../reports/weekly-report-2026-06-07.md), [06-21](../../reports/weekly-report-2026-06-21.md), [07-05](../../reports/weekly-report-2026-07-05.md), [07-12](../../reports/weekly-report-2026-07-12.md), [07-19](../../reports/weekly-report-2026-07-19.md), [08-03](../../reports/weekly-report-2026-08-09.md), [09-07](../../reports/weekly-report-2026-09-13.md), [11-01](../../reports/weekly-report-2026-11-01.md), [11-02](../../reports/weekly-report-2026-11-08.md)
+[03-22](../../reports/weekly-report-2026-03-22.md), [03-29](../../reports/weekly-report-2026-03-29.md), [04-05](../../reports/weekly-report-2026-04-05.md), [04-12](../../reports/weekly-report-2026-04-12.md), [04-19](../../reports/weekly-report-2026-04-19.md), [04-26](../../reports/weekly-report-2026-04-26.md), [05-03](../../reports/weekly-report-2026-05-03.md), [05-10](../../reports/weekly-report-2026-05-10.md), [05-17](../../reports/weekly-report-2026-05-17.md), [05-24](../../reports/weekly-report-2026-05-24.md), [05-31](../../reports/weekly-report-2026-05-31.md), [06-07](../../reports/weekly-report-2026-06-07.md), [06-21](../../reports/weekly-report-2026-06-21.md), [07-05](../../reports/weekly-report-2026-07-05.md), [07-12](../../reports/weekly-report-2026-07-12.md), [07-19](../../reports/weekly-report-2026-07-19.md), [08-03](../../reports/weekly-report-2026-08-09.md), [09-07](../../reports/weekly-report-2026-09-13.md), [11-01](../../reports/weekly-report-2026-11-01.md), [11-02](../../reports/weekly-report-2026-11-08.md), [11-23](../../reports/weekly-report-2026-11-29.md)

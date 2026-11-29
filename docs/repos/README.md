@@ -131,3 +131,7 @@ second.
 - marcelocantos/turnaround — discrete-event launch-site toy with seeded golden logs
 - marcelocantos/reactionpath — workholding puzzle gated by a planar statics solver
 - marcelocantos/gadgets — ESP32-S3 sshbox shell and GhostKey USB passthrough firmware
+- marcelocantos/keyalive — ESP32-S3 GhostKey firmware that presents the attached keyboard's identity and keeps a Mac awake
+- marcelocantos/pressgang — dry-run daemon that checks spare agent capacity and keeps filler hygiene
+- canticode/garmin-bridge — keychain-backed Garmin Personal API fetch served to Health on the tailnet
+- marcelocantos/t3-plugins — collection of T3 Code plugins with an agent-focused authoring guide

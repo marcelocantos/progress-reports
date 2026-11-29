@@ -6,26 +6,26 @@ Commercial work is included in the rolled-up metrics. Project-level detail for t
 
 ## At a Glance
 
-*44 weeks · 19 January – 22 November 2026*
+*45 weeks · 19 January – 29 November 2026*
 
-- **~12,200 commits** landed to default branches across **42+ repositories** in **20+ languages**
-- **~712–1,202 hours** of total human attention — the direction, review, and on-device testing a specification can't reach
-- **~13.8–23.2 years** of a single talented generalist's full-time work, produced at a **19–95× multiplier**
-- **~<span style="color:#1a7f37">+4.68M</span> net lines** of tracked change (excl. `vendor/` / `node_modules/` and the fleet `data/line-excludes.yaml` globs) — an activity signal, not hand-authored source
+- **~12,600 commits** landed to default branches across **42+ repositories** in **20+ languages**
+- **~740–1,248 hours** of total human attention — the direction, review, and on-device testing a specification can't reach
+- **~14.4–24.1 years** of a single talented generalist's full-time work, produced at a **19–95× multiplier**
+- **~<span style="color:#1a7f37">+4.84M</span> net lines** of tracked change (excl. `vendor/` / `node_modules/` and the fleet `data/line-excludes.yaml` globs) — an activity signal, not hand-authored source
 
 ## The Journey So Far
 
-Forty-four weeks, from 19 January to 22 November 2026. About **12,200 commits** have landed on default branches across more than forty repositories and over twenty languages. A single talented generalist would need roughly **fourteen to twenty-three years** to match that output, and the human attention behind it comes to about **710 to 1,200 hours**.
+Forty-five weeks, from 19 January to 29 November 2026. About **12,600 commits** have landed on default branches across more than forty repositories and over twenty languages. A single talented generalist would need roughly **fourteen to twenty-four years** to match that output, and the human attention behind it comes to about **740 to 1,250 hours**.
 
 **It began with products and plumbing.** The first months went to games and engines, parsers and languages, replication and query layers, and a growing set of small developer tools. The method was fixed early: specify carefully, let agents write the code, and test on real devices.
 
-**Then the agents became the project.** By spring the main work was the machinery for running many coding agents at once: transcript search, convergence ledgers, device automation, a fleet cockpit and a broker every seat runs on. Incidents taught what such a fleet needs, and each one produced a rule. Tokens never travel on a command line, the host mints request identity, and a stop must actually stop.
+**Then the agents became the project.** By spring the main work was the machinery for running many coding agents at once: transcript search, convergence ledgers, device automation, a fleet cockpit and a broker every seat runs on. Incidents taught what such a fleet needs, and each one produced a rule. Tokens never travel on a command line, the host mints request identity, and a stop must actually stop what it names.
 
-**Autumn moved toward self-sufficiency.** One provider core replaced several, a gated push replaced pull requests, and den removed its dependence on Homebrew. The tools stopped borrowing infrastructure and started owning it, from verification that runs locally to daemons that run under the operating system's own supervisor.
+**Autumn moved toward self-sufficiency.** One provider core replaced several, a gated push replaced pull requests, and the dependence on borrowed infrastructure shrank. Daemons run under the operating system's own supervisor, and now from signed copies whose identity survives a rebuild, so that a rebuild no longer revokes what a user granted.
 
-**Distrust of self-reported success is the recurring theme.** Agents write fast, so the scarce resource is evidence that work is finished. Gates fail closed, frozen exams cannot be edited by the author, and benchmarks are drawn without a pattern so that a faster result cannot be an artefact of friendly inputs. A monitor counts its own load, a backup treats an absent disk as a state rather than a stall, and a document viewer treats every document as hostile.
+**Evidence outranks assertion.** Agents write fast, so the scarce resource is proof that work is finished. Gates fail closed, frozen exams cannot be edited by the author, and a formal model counts only if a mutant of it fails. Defect hunts land each finding as a numbered target with a test, and a week of them can close across eight libraries at once. The same instinct rebuilt a wire protocol so that a session can exist only as the product of a handshake, implemented once and consumed everywhere.
 
-**The latest turn is fidelity by construction.** Rather than hand-write a large program in a new language, the work now transpiles the original mechanically and lets a parity gate decide every merge, so progress is a ledger of measured gaps. The same instinct runs through the smaller tools, which take regular defect hunts and land each finding as a numbered target with a test. Beside it, the editor the fleet works in gained a plugin protocol and a written process for merging a fast-moving upstream.
+**The newest surfaces are physical and spatial.** A sketch surface now lets an agent and a person share a Pencil, a 3D scene and an undo that feels immediate, drawn natively on each device. Beside it sit firmware, print protocols and personal data fetches, which keep the work close to hardware a person can touch.
 
 **The human role is direction and refusal.** The fleet supplies the volume. The person decides which design survives, which shortcut is forbidden and which result is not yet true. Most of the hours go there. The multiplier, usually 20× to 95×, is highest where a silent mistake would be costly and the AI can still be checked thoroughly, and lowest where store reviews, studio decisions or a human looking at a device set the pace.
 
@@ -40,6 +40,13 @@ The [top 50 achievements](docs/achievements.md) across all projects, ranked by m
 One page per repository, summarising its whole arc across the series: [docs/repos](docs/repos/README.md). Further journeys are in a [private companion](https://github.com/marcelocantos/progress-reports-private).
 
 ## Reports
+
+<details>
+<summary><a href="reports/weekly-report-2026-11-29.md"><b>2026-11-23…29</b></a> pigeon protocol v2, orthograph native 3D views, vellum v0.43–v0.49, spyder v0.112–v0.115, signed daemons, eight audit closures</summary>
+
+<b>pigeon</b> moved to a Noise handshake implemented once in C and verified by models whose mutants must fail, while <b>orthograph</b> gained native 3D views, decals and replica-predicted undo. <b>vellum</b> shipped seven releases and <b>spyder</b> four, with <b>claudia</b>, <b>loadmon</b> and <b>tapper</b> one each. Eleven repositories now sign with a Developer ID and run daemons from a fixed signed copy, and eight libraries closed audit findings. 421 commits across 33 repos, ~6.8-10.7 months traditional equivalent.
+
+</details>
 
 <details>
 <summary><a href="reports/weekly-report-2026-11-22.md"><b>2026-11-16…22</b></a> gouml PlantUML parity gate, T3 Code fork releases v0.6–v0.7, spyder device health, den native installs, vellum viewer hardening</summary>
@@ -355,6 +362,7 @@ Each row packs the period stats into one cell — commits (ℂ), lines added/rem
 
 | Week&nbsp;ℂommits&nbsp;☲±kloc<br>AI&nbsp;Human&nbsp;boost× | Highlights |
 |--------|------------|
+| <a href="/marcelocantos/progress-reports/blob/master/reports/weekly-report-2026-11-29.md">11-23</a>&nbsp;ℂ421&nbsp;☲<span style="color:#1a7f37">+218</span><span style="color:#cf222e">-58</span>\*<br><b>AI</b>28-46h&nbsp;<b>H</b>6.8-10.7mo&nbsp;26-66× | pigeon protocol v2, orthograph native 3D, vellum seven releases, signed daemons, audit closures. \*new globs: pigeon dist, orthograph testdata, hms generated |
 | <a href="/marcelocantos/progress-reports/blob/master/reports/weekly-report-2026-11-22.md">11-16</a>&nbsp;ℂ298&nbsp;☲<span style="color:#1a7f37">+160</span><span style="color:#cf222e">-26</span>\*<br><b>AI</b>22-38h&nbsp;<b>H</b>4.1-6.6mo&nbsp;19-52× | gouml parity gate, T3 Code fork releases, spyder device health, den native installs, vellum viewer hardening. \*new glob: den test corpus |
 | <a href="/marcelocantos/progress-reports/blob/master/reports/weekly-report-2026-11-15.md">11-09</a>&nbsp;ℂ487&nbsp;☲<span style="color:#1a7f37">+189</span><span style="color:#cf222e">-28</span>\*<br><b>AI</b>20-36h&nbsp;<b>H</b>4.8-7.6mo&nbsp;23-65× | T3 Code plugins, bullseye T3 panels, orthograph v0.1.0, spyder simulator leases, decimal kernel tuning. \*new globs: t3code Vendor, decimal benchmark dumps |
 | <a href="/marcelocantos/progress-reports/blob/master/reports/weekly-report-2026-11-08.md">11-02</a>&nbsp;ℂ1099&nbsp;☲<span style="color:#1a7f37">+385</span><span style="color:#cf222e">-34</span>\*<br><b>AI</b>20-38h&nbsp;<b>H</b>4.4-6.8mo&nbsp;20-55× | rustuml parity campaign, gouml transpiler, claudia v0.81–v0.85, eighteen oracle-first repos, sqlpipe Postgres. \*new globs: rustuml reviews, gouml pu |
@@ -399,7 +407,7 @@ Each row packs the period stats into one cell — commits (ℂ), lines added/rem
 | <a href="/marcelocantos/progress-reports/blob/master/reports/weekly-report-2026-02-08.md">02-02</a>&nbsp;ℂ77&nbsp;☲<span style="color:#1a7f37">+14</span><span style="color:#cf222e">-9</span>\*<br><b>AI</b>8-15h&nbsp;<b>H</b>3-5mo&nbsp;25-50× | Wire rendering architecture, engine extraction, bgfx-to-Dawn, progressive mip streaming + ASTC. \*+402k vendor omitted (ge +367k, +34k elsewhere) |
 | <a href="/marcelocantos/progress-reports/blob/master/reports/weekly-report-2026-02-01.md">01-26</a>&nbsp;ℂ61&nbsp;☲<span style="color:#1a7f37">+8</span><span style="color:#cf222e">-3</span>\*<br><b>AI</b>8-15h&nbsp;<b>H</b>2-4mo&nbsp;25-50× | 60-commit explosion (GPU atlas, RAII, Delaunay, damped rotation). \*+309k vendor omitted (+308k in one repo) |
 | <a href="/marcelocantos/progress-reports/blob/master/reports/weekly-report-2026-01-25.md">01-19</a>&nbsp;ℂ15&nbsp;☲<span style="color:#1a7f37">+2</span><span style="color:#cf222e">-1</span><br><b>AI</b>6-11h&nbsp;<b>H</b>1-2mo&nbsp;10-25× | globe prototype born, Android 16KB compliance, iOS resolution fix. |
-| **Totals**&nbsp;ℂ**~12,200**\*&nbsp;**☲<span style="color:#1a7f37">+6164</span><span style="color:#cf222e">-1483</span>**<br><b>AI</b>**712-1202h**&nbsp;<b>H</b>**13.8-23.2y** | \*landed commits only; ☲ excludes `**/vendor/**` and `**/node_modules/**` across the whole series (~+2985k vendor omitted), plus the fleet `data/line-excludes.yaml` globs from 07-20 onward (earlier weeks not restamped for those; `skills/synced/**` from 09-21; `pubspec.lock` and Unity `Assets/Tracks/**` from 09-28; xbnf `fromwbnf/testdata/arrai/stdlib/**` from 10-05; `marcelocantos/think` vault excluded from 10-12, with `knowledge/youtube/**` globbed; canticode/certs `profiles/**` and `certs/**` encrypted signing blobs from 10-19; `.jevons-worktrees-*` clones excluded from 10-19; jevons `mobile/android/app/src/main/cpp/` vendored sqlite3/json/lz4/sqlpipe/deepparser from 10-26; rustuml `docs/parity-reviews/**`, `tools/font-chain-reference/**` and `third_party/**`, gouml `pu/**` and lifted third-party trees, tooling evidence, portsets and generated stubs, and think `analysis/**` from 11-02; t3code `Vendor/**`, go-decimal-proposal benchmark result dumps, orthograph `licenses/**`, bullseye `THIRDPARTY.txt` and vellum `THIRD_PARTY_LICENSES.txt` from 11-09; den `tests/corpus/**` from 11-16). Remaining activity-signal inflation: Unity garage/UI/scenes, goldens/fixtures, prebuilts outside vendor/, codegen, committed sprites. |
+| **Totals**&nbsp;ℂ**~12,600**\*&nbsp;**☲<span style="color:#1a7f37">+6382</span><span style="color:#cf222e">-1541</span>**<br><b>AI</b>**740-1248h**&nbsp;<b>H</b>**14.4-24.1y** | \*landed commits only; ☲ excludes `**/vendor/**` and `**/node_modules/**` across the whole series (~+2985k vendor omitted), plus the fleet `data/line-excludes.yaml` globs from 07-20 onward (earlier weeks not restamped for those; `skills/synced/**` from 09-21; `pubspec.lock` and Unity `Assets/Tracks/**` from 09-28; xbnf `fromwbnf/testdata/arrai/stdlib/**` from 10-05; `marcelocantos/think` vault excluded from 10-12, with `knowledge/youtube/**` globbed; canticode/certs `profiles/**` and `certs/**` encrypted signing blobs from 10-19; `.jevons-worktrees-*` clones excluded from 10-19; jevons `mobile/android/app/src/main/cpp/` vendored sqlite3/json/lz4/sqlpipe/deepparser from 10-26; rustuml `docs/parity-reviews/**`, `tools/font-chain-reference/**` and `third_party/**`, gouml `pu/**` and lifted third-party trees, tooling evidence, portsets and generated stubs, and think `analysis/**` from 11-02; t3code `Vendor/**`, go-decimal-proposal benchmark result dumps, orthograph `licenses/**`, bullseye `THIRDPARTY.txt` and vellum `THIRD_PARTY_LICENSES.txt` from 11-09; den `tests/corpus/**` from 11-16; pigeon `dist/**`, orthograph `internal/*/testdata/**` and the translated application's generated `.g.cs`, `borland-units.json` and `vendor_slices/**` from 11-23). Remaining activity-signal inflation: Unity garage/UI/scenes, goldens/fixtures, prebuilts outside vendor/, codegen, committed sprites. |
 
 
 ## Guide

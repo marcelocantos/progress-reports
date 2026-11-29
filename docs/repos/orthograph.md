@@ -14,6 +14,7 @@ In the week ending 25 Oct iOS signing moved to the Canticode Apple team, with fa
 
 - **Empty repo to brew-installable in six days** — Mac daemon, MCP scene graph with stable ULIDs, Pencil iPad app, pigeon QR pairing proven through the shipped binary. ([2026-08-09](../../reports/weekly-report-2026-08-09.md))
 - **Canticode product, tap token out of CI** — closed-source conversion, daemon HTTP MCP with flock instance lock, padlink/render expansion, formulae published by tapper. ([2026-08-30](../../reports/weekly-report-2026-08-30.md))
+- **Native 3D spaces** — parametric models posed through joints, drawn natively on web, iPad and Android with decals and surface text, and undo predicted from a truth replica. ([11-23](../../reports/weekly-report-2026-11-29.md))
 
 ## Standouts
 
@@ -25,12 +26,12 @@ In the week ending 25 Oct iOS signing moved to the Canticode Apple team, with fa
 
 | Metric | Value |
 |--------|-------|
-| Weeks active | 5 |
-| Commits | ~127 |
+| Weeks active | 6 |
+| Commits | ~229 |
 | Human attention | ~8–14 h |
 | Traditional equivalent | ~1.1–1.8 months |
 | Multiplier | ~25–95× |
 
 ## Weekly reports
 
-[08-03](../../reports/weekly-report-2026-08-09.md), [08-24](../../reports/weekly-report-2026-08-30.md), [10-19](../../reports/weekly-report-2026-10-25.md), [11-09](../../reports/weekly-report-2026-11-15.md), [11-16](../../reports/weekly-report-2026-11-22.md)
+[08-03](../../reports/weekly-report-2026-08-09.md), [08-24](../../reports/weekly-report-2026-08-30.md), [10-19](../../reports/weekly-report-2026-10-25.md), [11-09](../../reports/weekly-report-2026-11-15.md), [11-16](../../reports/weekly-report-2026-11-22.md), [11-23](../../reports/weekly-report-2026-11-29.md)
