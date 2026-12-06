@@ -6,28 +6,28 @@ Commercial work is included in the rolled-up metrics. Project-level detail for t
 
 ## At a Glance
 
-*45 weeks · 19 January – 29 November 2026*
+*46 weeks · 19 January – 6 December 2026*
 
-- **~12,600 commits** landed to default branches across **42+ repositories** in **20+ languages**
-- **~740–1,248 hours** of total human attention — the direction, review, and on-device testing a specification can't reach
-- **~14.4–24.1 years** of a single talented generalist's full-time work, produced at a **19–95× multiplier**
-- **~<span style="color:#1a7f37">+4.84M</span> net lines** of tracked change (excl. `vendor/` / `node_modules/` and the fleet `data/line-excludes.yaml` globs) — an activity signal, not hand-authored source
+- **~13,200 commits** landed to default branches across **42+ repositories** in **20+ languages**
+- **~772–1,300 hours** of total human attention — the direction, review, and on-device testing a specification can't reach
+- **~15.0–25.1 years** of a single talented generalist's full-time work, produced at a **19–95× multiplier**
+- **~<span style="color:#1a7f37">+5.02M</span> net lines** of tracked change (excl. `vendor/` / `node_modules/` and the fleet `data/line-excludes.yaml` globs) — an activity signal, not hand-authored source
 
 ## The Journey So Far
 
-Forty-five weeks, from 19 January to 29 November 2026. About **12,600 commits** have landed on default branches across more than forty repositories and over twenty languages. A single talented generalist would need roughly **fourteen to twenty-four years** to match that output, and the human attention behind it comes to about **740 to 1,250 hours**.
+Forty-six weeks, from 19 January to 6 December 2026. About **13,200 commits** have landed on default branches across more than forty repositories and over twenty languages, for roughly 15–25 years of single-generalist effort against under 1,300 hours of human attention. The figures are ranges because the work is estimated rather than timed, but the shape of the series is not in doubt: output of this kind and breadth, sustained week after week, is not what one person produces alone.
 
-**It began with products and plumbing.** The first months went to games and engines, parsers and languages, replication and query layers, and a growing set of small developer tools. The method was fixed early: specify carefully, let agents write the code, and test on real devices.
+**It began with products and plumbing.** The first months went to games and engines, parsers and languages, replication protocols and the libraries underneath them. Each piece was built to a standard where it could be proved: formal models, fuzzers, golden outputs and cross-language test vectors arrived with the code, not after it.
 
-**Then the agents became the project.** By spring the main work was the machinery for running many coding agents at once: transcript search, convergence ledgers, device automation, a fleet cockpit and a broker every seat runs on. Incidents taught what such a fleet needs, and each one produced a rule. Tokens never travel on a command line, the host mints request identity, and a stop must actually stop what it names.
+**Then the agents became the project.** By spring the main work was the machinery for running many coding agents at once: brokers, capability gates, ledgers of targets, usage meters and device labs. The tools that make agents productive were themselves written by agents, and each one shortened the next.
 
-**Autumn moved toward self-sufficiency.** One provider core replaced several, a gated push replaced pull requests, and the dependence on borrowed infrastructure shrank. Daemons run under the operating system's own supervisor, and now from signed copies whose identity survives a rebuild, so that a rebuild no longer revokes what a user granted.
+**Autumn moved toward self-sufficiency.** Environment managers, signed daemons, job runners and monitors replaced borrowed infrastructure, so the fleet could be built, released, observed and held to account on its own terms. The latest weeks show the pattern at full stretch: a game streams to a phone with its audio and sensors, a job pool admits work through leases and human gates, and a sweep of defect hunts and test-honesty audits runs across thirty libraries in a week.
 
-**Evidence outranks assertion.** Agents write fast, so the scarce resource is proof that work is finished. Gates fail closed, frozen exams cannot be edited by the author, and a formal model counts only if a mutant of it fails. Defect hunts land each finding as a numbered target with a test, and a week of them can close across eight libraries at once. The same instinct rebuilt a wire protocol so that a session can exist only as the product of a handshake, implemented once and consumed everywhere.
+**Evidence outranks assertion.** Agents write fast, so the scarce resource is proof that work is finished. Gates fail closed, models carry mutants that must fail, references are measured on the real host rather than reasoned about, and a target is achieved only when its check passes. A growing share of each week goes to making oracles able to fail and to pinning what the code does today before deciding whether it is right.
 
-**The newest surfaces are physical and spatial.** A sketch surface now lets an agent and a person share a Pencil, a 3D scene and an undo that feels immediate, drawn natively on each device. Beside it sit firmware, print protocols and personal data fetches, which keep the work close to hardware a person can touch.
+**The newest surfaces are physical and spatial.** A sketch surface with native 3D on four hosts, streamed games on real devices, a desk display on an ESP32 and printed parts sit beside the software, and they set the pace: devices, screens and fitted parts cannot be argued with.
 
-**The human role is direction and refusal.** The fleet supplies the volume. The person decides which design survives, which shortcut is forbidden and which result is not yet true. Most of the hours go there. The multiplier, usually 20× to 95×, is highest where a silent mistake would be costly and the AI can still be checked thoroughly, and lowest where store reviews, studio decisions or a human looking at a device set the pace.
+**The human role is direction and refusal.** The fleet supplies volume and the human supplies judgement: choosing what a system must prove, rejecting designs that cannot be checked, deciding when an approval needs a person, and testing on devices that no specification reaches. That is why the multiplier sits in the tens rather than the hundreds. The remaining effort is concentrated exactly where taste, risk and physical reality live.
 
 ![Daily active repositories — full timeline](reports/timeline.svg)
 
@@ -40,6 +40,13 @@ The [top 50 achievements](docs/achievements.md) across all projects, ranked by m
 One page per repository, summarising its whole arc across the series: [docs/repos](docs/repos/README.md). Further journeys are in a [private companion](https://github.com/marcelocantos/progress-reports-private).
 
 ## Reports
+
+<details>
+<summary><a href="reports/weekly-report-2026-12-06.md"><b>2026-11-30…12-06</b></a> streamed games on devices, cv leases and gates, loadmon v0.3–v0.11, bullseye owner attention, gouml reference-host parity</summary>
+
+<b>ge</b> and <b>spyder</b> stream a game's command stream, Opus audio and device effects to a player over <b>pigeon</b>, while <b>cv</b> shipped five releases built on SQLite leases and human gates, <b>loadmon</b> nine, and <b>bullseye</b> four. <b>gouml</b> measured fonts and Java semantics from its reference host, <b>orthograph</b> passed its Fold gate, and an audit sweep covered some thirty libraries. 633 commits across 57 repos, ~7.7-12.2 months traditional equivalent.
+
+</details>
 
 <details>
 <summary><a href="reports/weekly-report-2026-11-29.md"><b>2026-11-23…29</b></a> pigeon protocol v2, orthograph native 3D views, vellum v0.43–v0.49, spyder v0.112–v0.115, signed daemons, eight audit closures</summary>
@@ -362,6 +369,7 @@ Each row packs the period stats into one cell — commits (ℂ), lines added/rem
 
 | Week&nbsp;ℂommits&nbsp;☲±kloc<br>AI&nbsp;Human&nbsp;boost× | Highlights |
 |--------|------------|
+| <a href="/marcelocantos/progress-reports/blob/master/reports/weekly-report-2026-12-06.md">11-30</a>&nbsp;ℂ633&nbsp;☲<span style="color:#1a7f37">+194</span><span style="color:#cf222e">-16</span>\*<br><b>AI</b>32-52h&nbsp;<b>H</b>7.7-12.2mo&nbsp;26-67× | streamed games on devices, cv leases and gates, loadmon nine releases, bullseye owner attention, audit sweep. \*new globs: gouml triage and captures, yourworld2 cubemap dumps |
 | <a href="/marcelocantos/progress-reports/blob/master/reports/weekly-report-2026-11-29.md">11-23</a>&nbsp;ℂ421&nbsp;☲<span style="color:#1a7f37">+218</span><span style="color:#cf222e">-58</span>\*<br><b>AI</b>28-46h&nbsp;<b>H</b>6.8-10.7mo&nbsp;26-66× | pigeon protocol v2, orthograph native 3D, vellum seven releases, signed daemons, audit closures. \*new globs: pigeon dist, orthograph testdata, hms generated |
 | <a href="/marcelocantos/progress-reports/blob/master/reports/weekly-report-2026-11-22.md">11-16</a>&nbsp;ℂ298&nbsp;☲<span style="color:#1a7f37">+160</span><span style="color:#cf222e">-26</span>\*<br><b>AI</b>22-38h&nbsp;<b>H</b>4.1-6.6mo&nbsp;19-52× | gouml parity gate, T3 Code fork releases, spyder device health, den native installs, vellum viewer hardening. \*new glob: den test corpus |
 | <a href="/marcelocantos/progress-reports/blob/master/reports/weekly-report-2026-11-15.md">11-09</a>&nbsp;ℂ487&nbsp;☲<span style="color:#1a7f37">+189</span><span style="color:#cf222e">-28</span>\*<br><b>AI</b>20-36h&nbsp;<b>H</b>4.8-7.6mo&nbsp;23-65× | T3 Code plugins, bullseye T3 panels, orthograph v0.1.0, spyder simulator leases, decimal kernel tuning. \*new globs: t3code Vendor, decimal benchmark dumps |
@@ -407,7 +415,7 @@ Each row packs the period stats into one cell — commits (ℂ), lines added/rem
 | <a href="/marcelocantos/progress-reports/blob/master/reports/weekly-report-2026-02-08.md">02-02</a>&nbsp;ℂ77&nbsp;☲<span style="color:#1a7f37">+14</span><span style="color:#cf222e">-9</span>\*<br><b>AI</b>8-15h&nbsp;<b>H</b>3-5mo&nbsp;25-50× | Wire rendering architecture, engine extraction, bgfx-to-Dawn, progressive mip streaming + ASTC. \*+402k vendor omitted (ge +367k, +34k elsewhere) |
 | <a href="/marcelocantos/progress-reports/blob/master/reports/weekly-report-2026-02-01.md">01-26</a>&nbsp;ℂ61&nbsp;☲<span style="color:#1a7f37">+8</span><span style="color:#cf222e">-3</span>\*<br><b>AI</b>8-15h&nbsp;<b>H</b>2-4mo&nbsp;25-50× | 60-commit explosion (GPU atlas, RAII, Delaunay, damped rotation). \*+309k vendor omitted (+308k in one repo) |
 | <a href="/marcelocantos/progress-reports/blob/master/reports/weekly-report-2026-01-25.md">01-19</a>&nbsp;ℂ15&nbsp;☲<span style="color:#1a7f37">+2</span><span style="color:#cf222e">-1</span><br><b>AI</b>6-11h&nbsp;<b>H</b>1-2mo&nbsp;10-25× | globe prototype born, Android 16KB compliance, iOS resolution fix. |
-| **Totals**&nbsp;ℂ**~12,600**\*&nbsp;**☲<span style="color:#1a7f37">+6382</span><span style="color:#cf222e">-1541</span>**<br><b>AI</b>**740-1248h**&nbsp;<b>H</b>**14.4-24.1y** | \*landed commits only; ☲ excludes `**/vendor/**` and `**/node_modules/**` across the whole series (~+2985k vendor omitted), plus the fleet `data/line-excludes.yaml` globs from 07-20 onward (earlier weeks not restamped for those; `skills/synced/**` from 09-21; `pubspec.lock` and Unity `Assets/Tracks/**` from 09-28; xbnf `fromwbnf/testdata/arrai/stdlib/**` from 10-05; `marcelocantos/think` vault excluded from 10-12, with `knowledge/youtube/**` globbed; canticode/certs `profiles/**` and `certs/**` encrypted signing blobs from 10-19; `.jevons-worktrees-*` clones excluded from 10-19; jevons `mobile/android/app/src/main/cpp/` vendored sqlite3/json/lz4/sqlpipe/deepparser from 10-26; rustuml `docs/parity-reviews/**`, `tools/font-chain-reference/**` and `third_party/**`, gouml `pu/**` and lifted third-party trees, tooling evidence, portsets and generated stubs, and think `analysis/**` from 11-02; t3code `Vendor/**`, go-decimal-proposal benchmark result dumps, orthograph `licenses/**`, bullseye `THIRDPARTY.txt` and vellum `THIRD_PARTY_LICENSES.txt` from 11-09; den `tests/corpus/**` from 11-16; pigeon `dist/**`, orthograph `internal/*/testdata/**` and the translated application's generated `.g.cs`, `borland-units.json` and `vendor_slices/**` from 11-23). Remaining activity-signal inflation: Unity garage/UI/scenes, goldens/fixtures, prebuilts outside vendor/, codegen, committed sprites. |
+| **Totals**&nbsp;ℂ**~13,200**\*&nbsp;**☲<span style="color:#1a7f37">+6576</span><span style="color:#cf222e">-1557</span>**<br><b>AI</b>**772-1300h**&nbsp;<b>H</b>**15.0-25.1y** | \*landed commits only; ☲ excludes `**/vendor/**` and `**/node_modules/**` across the whole series (~+2985k vendor omitted), plus the fleet `data/line-excludes.yaml` globs from 07-20 onward (earlier weeks not restamped for those; `skills/synced/**` from 09-21; `pubspec.lock` and Unity `Assets/Tracks/**` from 09-28; xbnf `fromwbnf/testdata/arrai/stdlib/**` from 10-05; `marcelocantos/think` vault excluded from 10-12, with `knowledge/youtube/**` globbed; canticode/certs `profiles/**` and `certs/**` encrypted signing blobs from 10-19; `.jevons-worktrees-*` clones excluded from 10-19; jevons `mobile/android/app/src/main/cpp/` vendored sqlite3/json/lz4/sqlpipe/deepparser from 10-26; rustuml `docs/parity-reviews/**`, `tools/font-chain-reference/**` and `third_party/**`, gouml `pu/**` and lifted third-party trees, tooling evidence, portsets and generated stubs, and think `analysis/**` from 11-02; t3code `Vendor/**`, go-decimal-proposal benchmark result dumps, orthograph `licenses/**`, bullseye `THIRDPARTY.txt` and vellum `THIRD_PARTY_LICENSES.txt` from 11-09; den `tests/corpus/**` from 11-16; pigeon `dist/**`, orthograph `internal/*/testdata/**` and the translated application's generated `.g.cs`, `borland-units.json` and `vendor_slices/**` from 11-23; gouml `docs/triage/**` and `rt/internal/fontgen/captures/**`, and yourworld2 `docs/cubemap-*.json` from 11-30). Remaining activity-signal inflation: Unity garage/UI/scenes, goldens/fixtures, prebuilts outside vendor/, codegen, committed sprites. |
 
 
 ## Guide

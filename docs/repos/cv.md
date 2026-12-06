@@ -29,12 +29,12 @@ Then the project was **renamed to cv**, and its first major feature under the ne
 
 | Metric | Value |
 |--------|-------|
-| Weeks active | 7 |
-| Commits | ~49 |
+| Weeks active | 8 |
+| Commits | ~78 |
 | Human attention | ~5–10 h |
 | Traditional equivalent | ~2.3–3.5 months |
 | Multiplier | ~20–95× |
 
 ## Weekly reports
 
-[02-22](../../reports/weekly-report-2026-02-22.md), [03-01](../../reports/weekly-report-2026-03-01.md), [04-19](../../reports/weekly-report-2026-04-19.md), [04-26](../../reports/weekly-report-2026-04-26.md), [05-03](../../reports/weekly-report-2026-05-03.md), [05-31](../../reports/weekly-report-2026-05-31.md), [06-07](../../reports/weekly-report-2026-06-07.md)
+[02-22](../../reports/weekly-report-2026-02-22.md), [03-01](../../reports/weekly-report-2026-03-01.md), [04-19](../../reports/weekly-report-2026-04-19.md), [04-26](../../reports/weekly-report-2026-04-26.md), [05-03](../../reports/weekly-report-2026-05-03.md), [05-31](../../reports/weekly-report-2026-05-31.md), [06-07](../../reports/weekly-report-2026-06-07.md), [11-30](../../reports/weekly-report-2026-12-06.md)

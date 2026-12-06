@@ -29,12 +29,12 @@ The follow-on weeks eliminated allocations rather than adding capability. v1.10.
 
 | Metric | Value |
 |--------|-------|
-| Weeks active | 7 |
-| Commits | 69 |
+| Weeks active | 8 |
+| Commits | 71 |
 | Human attention | ~13–21.5 h |
 | Traditional equivalent | 1.2–2.1 months |
 | Multiplier | ~25–50× |
 
 ## Weekly reports
 
-[03-01](../../reports/weekly-report-2026-03-01.md), [03-08](../../reports/weekly-report-2026-03-08.md), [03-15](../../reports/weekly-report-2026-03-15.md), [08-24](../../reports/weekly-report-2026-08-30.md), [08-31](../../reports/weekly-report-2026-09-06.md), [09-07](../../reports/weekly-report-2026-09-13.md), [11-23](../../reports/weekly-report-2026-11-29.md)
+[03-01](../../reports/weekly-report-2026-03-01.md), [03-08](../../reports/weekly-report-2026-03-08.md), [03-15](../../reports/weekly-report-2026-03-15.md), [08-24](../../reports/weekly-report-2026-08-30.md), [08-31](../../reports/weekly-report-2026-09-06.md), [09-07](../../reports/weekly-report-2026-09-13.md), [11-23](../../reports/weekly-report-2026-11-29.md), [11-30](../../reports/weekly-report-2026-12-06.md)

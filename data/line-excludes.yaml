@@ -42,6 +42,8 @@ repos:
     - ge/verdicts/**
     # per-device layout measurement dumps (~51k lines in the week of 2026-11-09)
     - tests/layout/reports/**
+    # cubemap compression study and validation dumps (~32k lines, 2026-12)
+    - docs/cubemap-*.json
 
   squz/multimaze2:
     - golden/**
@@ -171,6 +173,9 @@ repos:
     # regenerates it"): ~270k lines in the week the repo began.
     - pu/**
     - test-diagrams/**
+    # triage verdict TSVs and captured font-advance dumps (~26k lines, 2026-12)
+    - docs/triage/**
+    - rt/internal/fontgen/captures/**
 
   # hms2 port tooling: oracle/evidence is captured Delphi evidence (6.3M lines
   # deleted in one tidy-up), portsets/ are generated coverage ledgers and

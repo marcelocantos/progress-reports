@@ -23,12 +23,12 @@ The following week shipped fork releases v0.6.0 and v0.7.0. Panels can replace b
 
 | Metric | Value |
 |--------|-------|
-| Weeks active | 3 |
-| Commits | 24 |
+| Weeks active | 4 |
+| Commits | 28 |
 | Human attention | not broken out beyond the weekly tables |
 | Traditional equivalent | ~0.4–0.6 months in the latest week |
 | Multiplier | not broken out beyond the weekly tables |
 
 ## Weekly reports
 
-[11-09](../../reports/weekly-report-2026-11-15.md), [11-16](../../reports/weekly-report-2026-11-22.md), [11-23](../../reports/weekly-report-2026-11-29.md)
+[11-09](../../reports/weekly-report-2026-11-15.md), [11-16](../../reports/weekly-report-2026-11-22.md), [11-23](../../reports/weekly-report-2026-11-29.md), [11-30](../../reports/weekly-report-2026-12-06.md)

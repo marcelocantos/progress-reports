@@ -41,12 +41,12 @@ September closed the rest of that ladder at **42× end-to-end / 106× on eval** 
 
 | Metric | Value |
 |--------|-------|
-| Weeks active | 8 |
-| Commits | 54 |
+| Weeks active | 9 |
+| Commits | 56 |
 | Human attention | ~13.5–22 h |
 | Traditional equivalent | ~1.6–2.6 months |
 | Multiplier | ~25–90× |
 
 ## Weekly reports
 
-[02-15](../../reports/weekly-report-2026-02-15.md), [03-01](../../reports/weekly-report-2026-03-01.md), [03-08](../../reports/weekly-report-2026-03-08.md), [04-12](../../reports/weekly-report-2026-04-12.md), [07-12](../../reports/weekly-report-2026-07-12.md), [07-19](../../reports/weekly-report-2026-07-19.md), [08-24](../../reports/weekly-report-2026-08-30.md), [09-07](../../reports/weekly-report-2026-09-13.md)
+[02-15](../../reports/weekly-report-2026-02-15.md), [03-01](../../reports/weekly-report-2026-03-01.md), [03-08](../../reports/weekly-report-2026-03-08.md), [04-12](../../reports/weekly-report-2026-04-12.md), [07-12](../../reports/weekly-report-2026-07-12.md), [07-19](../../reports/weekly-report-2026-07-19.md), [08-24](../../reports/weekly-report-2026-08-30.md), [09-07](../../reports/weekly-report-2026-09-13.md), [11-30](../../reports/weekly-report-2026-12-06.md)
