@@ -136,3 +136,6 @@ second.
 - canticode/garmin-bridge — keychain-backed Garmin Personal API fetch served to Health on the tailnet
 - marcelocantos/t3-plugins — collection of T3 Code plugins with an agent-focused authoring guide
 - marcelocantos/logitech-plugins — Logitech Creative Console plugins for the Loadmon dashboard and a live T3 usage key
+- canticode/dropship — preview admin console extracted from Stock Cars, with protocol v1 signed commands, tenants and entitlements
+- marcelocantos/jago — Spring Boot to Go transpiler that converts Spring abstractions onto a Go runtime and checks converted operations against the JVM
+- marcelocantos/sprig — copy-on-write workspace cloning that rejects a clonefile result that is not a shared clone

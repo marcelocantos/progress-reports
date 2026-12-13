@@ -8,6 +8,8 @@ gouml began in the first week of November as a deliberate alternative to hand-po
 
 The second landing week made it a measured port. 61 commits ported mindmap, WBS, JSON, YAML, Gantt, salt, network, timing, Wire, regex, EBNF, Git log, chart, board and legacy activity diagrams, and PlantUML's own command line. A `make parity` gate with name-level locks and a clock pin judges each integrator merge, and a ladder of audits files every remaining difference as a numbered target. Layout fidelity depends on Java's font metrics, so fallback advances are captured as tables rather than guessed.
 
+In December the port reached its fidelity target: 🎯T1.4 was achieved after JLaTeXMath 1.0.7 was transpiled for math layout and TextLayout bounds were matched from reference-host captures for CJK, Hebrew, Arabic and Thai, with a compiler oracle checking that generated code does not fuse Java's floating-point operations.
+
 ## Highlights
 
 - **Mechanical transpilation of PlantUML** — tree-sitter-driven `j2go` with a Java-semantics runtime. ([2026-11-08](../../reports/weekly-report-2026-11-08.md))
@@ -23,12 +25,12 @@ The second landing week made it a measured port. 61 commits ported mindmap, WBS,
 
 | Metric | Value |
 |--------|-------|
-| Weeks active | 5 |
-| Commits | 164 |
+| Weeks active | 6 |
+| Commits | 427 |
 | Human attention | ~3–5 h in the latest week |
 | Traditional equivalent | ~1.0–1.7 months in the latest week |
 | Multiplier | not broken out beyond the weekly tables |
 
 ## Weekly reports
 
-[11-02](../../reports/weekly-report-2026-11-08.md), [11-09](../../reports/weekly-report-2026-11-15.md), [11-16](../../reports/weekly-report-2026-11-22.md), [11-23](../../reports/weekly-report-2026-11-29.md), [11-30](../../reports/weekly-report-2026-12-06.md)
+[11-02](../../reports/weekly-report-2026-11-08.md), [11-09](../../reports/weekly-report-2026-11-15.md), [11-16](../../reports/weekly-report-2026-11-22.md), [11-23](../../reports/weekly-report-2026-11-29.md), [11-30](../../reports/weekly-report-2026-12-06.md), [12-07](../../reports/weekly-report-2026-12-13.md)
