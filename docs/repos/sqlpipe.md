@@ -36,6 +36,7 @@ The replica and peer sessions were then generated from state-machine definitions
 - **Full structural schema fingerprint** — a lossy 32-bit fold replaced by the complete structural hash across the C++ core and all three binding mirrors, cutting false schema-equality collisions; `deepparser` vendored into `CSqlpipe` for a standalone Swift build. ([07-12](../../reports/weekly-report-2026-07-12.md))
 - **Reopen-safe metadata and migration diagnostics** — v0.29→v0.30 preserved `_sqlpipe_meta` across `Database` reopen and enriched migration diagnostics, with dual-channel transport tests. ([07-19](../../reports/weekly-report-2026-07-19.md))
 - **Replica prediction across three languages** — `begin`/`commit`/`end`/`rollback_prediction` and `queue_while_predicting` exposed through CGo with a Swift `TruthReplica`, shipped in the same week as its first consumer (v0.31.0). ([2026-08-09](../../reports/weekly-report-2026-08-09.md))
+- **Notify lifecycle generated with machgen** — serialised query notifications, scoped query recovery, and npm publication from origin's tag (v0.39.0–v0.40.0). ([12-14](../../reports/weekly-report-2026-12-20.md))
 
 ## Standouts
 
@@ -49,12 +50,12 @@ The replica and peer sessions were then generated from state-machine definitions
 
 | Metric | Value |
 |--------|-------|
-| Weeks active | 25 |
-| Commits | ~211 |
+| Weeks active | 26 |
+| Commits | ~248 |
 | Human attention | ~30–48 h |
 | Traditional equivalent | ~3.3–5.3 months |
 | Multiplier | ~18–95× |
 
 ## Weekly reports
 
-[02-22](../../reports/weekly-report-2026-02-22.md), [03-01](../../reports/weekly-report-2026-03-01.md), [03-08](../../reports/weekly-report-2026-03-08.md), [03-15](../../reports/weekly-report-2026-03-15.md), [03-22](../../reports/weekly-report-2026-03-22.md), [03-29](../../reports/weekly-report-2026-03-29.md), [04-05](../../reports/weekly-report-2026-04-05.md), [04-12](../../reports/weekly-report-2026-04-12.md), [04-19](../../reports/weekly-report-2026-04-19.md), [05-03](../../reports/weekly-report-2026-05-03.md), [05-10](../../reports/weekly-report-2026-05-10.md), [06-14](../../reports/weekly-report-2026-06-14.md), [06-21](../../reports/weekly-report-2026-06-21.md), [06-28](../../reports/weekly-report-2026-06-28.md), [07-05](../../reports/weekly-report-2026-07-05.md), [07-12](../../reports/weekly-report-2026-07-12.md), [07-19](../../reports/weekly-report-2026-07-19.md), [08-03](../../reports/weekly-report-2026-08-09.md), [10-19](../../reports/weekly-report-2026-10-25.md), [11-01](../../reports/weekly-report-2026-11-01.md), [11-02](../../reports/weekly-report-2026-11-08.md), [11-16](../../reports/weekly-report-2026-11-22.md), [11-23](../../reports/weekly-report-2026-11-29.md), [11-30](../../reports/weekly-report-2026-12-06.md), [12-07](../../reports/weekly-report-2026-12-13.md)
+[02-22](../../reports/weekly-report-2026-02-22.md), [03-01](../../reports/weekly-report-2026-03-01.md), [03-08](../../reports/weekly-report-2026-03-08.md), [03-15](../../reports/weekly-report-2026-03-15.md), [03-22](../../reports/weekly-report-2026-03-22.md), [03-29](../../reports/weekly-report-2026-03-29.md), [04-05](../../reports/weekly-report-2026-04-05.md), [04-12](../../reports/weekly-report-2026-04-12.md), [04-19](../../reports/weekly-report-2026-04-19.md), [05-03](../../reports/weekly-report-2026-05-03.md), [05-10](../../reports/weekly-report-2026-05-10.md), [06-14](../../reports/weekly-report-2026-06-14.md), [06-21](../../reports/weekly-report-2026-06-21.md), [06-28](../../reports/weekly-report-2026-06-28.md), [07-05](../../reports/weekly-report-2026-07-05.md), [07-12](../../reports/weekly-report-2026-07-12.md), [07-19](../../reports/weekly-report-2026-07-19.md), [08-03](../../reports/weekly-report-2026-08-09.md), [10-19](../../reports/weekly-report-2026-10-25.md), [11-01](../../reports/weekly-report-2026-11-01.md), [11-02](../../reports/weekly-report-2026-11-08.md), [11-16](../../reports/weekly-report-2026-11-22.md), [11-23](../../reports/weekly-report-2026-11-29.md), [11-30](../../reports/weekly-report-2026-12-06.md), [12-07](../../reports/weekly-report-2026-12-13.md), [12-14](../../reports/weekly-report-2026-12-20.md)

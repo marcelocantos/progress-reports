@@ -15,6 +15,7 @@ The following week made the trees faster and lazier: the popover fetches one tre
 - **`loadmond` root helper** — directory I/O trees covering 60% of each level and a disk-use tree ranked by bytes stored. ([10-19](../../reports/weekly-report-2026-10-25.md))
 - **Lazy trees** — one level per fetch, hidden quiet rows and collapsed wrappers. ([10-26](../../reports/weekly-report-2026-11-01.md))
 - **Release packaging from the checkout** — and a recorded requirement that directory growth stays readable with the popover closed. ([11-02](../../reports/weekly-report-2026-11-08.md))
+- **Incidents judged in sampled time** — disk forecast from one watched curve, incident windows that count only sampled time and survive restarts, and memory and storage meters in the menu bar (v0.14.0–v0.16.0). ([12-14](../../reports/weekly-report-2026-12-20.md))
 
 ## Standouts
 
@@ -25,12 +26,12 @@ The following week made the trees faster and lazier: the popover fetches one tre
 
 | Metric | Value |
 |--------|-------|
-| Weeks active | 8 |
-| Commits | 241 |
+| Weeks active | 9 |
+| Commits | 329 |
 | Human attention | not broken out in report tables |
 | Traditional equivalent | not broken out in report tables |
 | Multiplier | not broken out in report tables |
 
 ## Weekly reports
 
-[10-19](../../reports/weekly-report-2026-10-25.md), [10-26](../../reports/weekly-report-2026-11-01.md), [11-02](../../reports/weekly-report-2026-11-08.md), [11-09](../../reports/weekly-report-2026-11-15.md), [11-16](../../reports/weekly-report-2026-11-22.md), [11-23](../../reports/weekly-report-2026-11-29.md), [11-30](../../reports/weekly-report-2026-12-06.md), [12-07](../../reports/weekly-report-2026-12-13.md)
+[10-19](../../reports/weekly-report-2026-10-25.md), [10-26](../../reports/weekly-report-2026-11-01.md), [11-02](../../reports/weekly-report-2026-11-08.md), [11-09](../../reports/weekly-report-2026-11-15.md), [11-16](../../reports/weekly-report-2026-11-22.md), [11-23](../../reports/weekly-report-2026-11-29.md), [11-30](../../reports/weekly-report-2026-12-06.md), [12-07](../../reports/weekly-report-2026-12-13.md), [12-14](../../reports/weekly-report-2026-12-20.md)

@@ -44,6 +44,7 @@ The following week brought thirteen releases (v0.116.0–v0.128.0): standing ord
 - **USB reverse, and a link to a dismissed run** — `adb reverse` with a loopback bind is the default app channel; `#verify/<id>` opens a finished run read-only. ([2026-10-11](../../reports/weekly-report-2026-10-11.md))
 - **Resident iOS agent per device (v0.98–v0.102)** — supervised DeviceKit runner per iPhone; reboot/replug recovery; bounded listings and adb; archive-not-delete retention. ([2026-10-25](../../reports/weekly-report-2026-10-25.md))
 - **WebCodecs glass (🎯T101.5)** — H.264 decode in Chrome with an SP2V oracle; IDBFS snapshots; pairing link and QR; USB2 deadlines (🎯T172). ([11-01](../../reports/weekly-report-2026-11-01.md))
+- **One owner of shared device state** — record-based tunnel adoption, a reconnect governor and an Android install gate (v0.129.0–v0.135.0). ([12-14](../../reports/weekly-report-2026-12-20.md))
 
 ## Standouts
 
@@ -58,12 +59,12 @@ The following week brought thirteen releases (v0.116.0–v0.128.0): standing ord
 
 | Metric | Value |
 |--------|-------|
-| Weeks active | 30 |
-| Commits | ~753 |
+| Weeks active | 31 |
+| Commits | ~813 |
 | Human attention | ~50–88 h |
 | Traditional equivalent | ~6.2–10.0 months |
 | Multiplier | ~18–60× |
 
 ## Weekly reports
 
-[04-19](../../reports/weekly-report-2026-04-19.md), [04-26](../../reports/weekly-report-2026-04-26.md), [05-03](../../reports/weekly-report-2026-05-03.md), [05-10](../../reports/weekly-report-2026-05-10.md), [05-24](../../reports/weekly-report-2026-05-24.md), [05-31](../../reports/weekly-report-2026-05-31.md), [06-07](../../reports/weekly-report-2026-06-07.md), [06-14](../../reports/weekly-report-2026-06-14.md), [06-21](../../reports/weekly-report-2026-06-21.md), [07-05](../../reports/weekly-report-2026-07-05.md), [07-12](../../reports/weekly-report-2026-07-12.md), [07-19](../../reports/weekly-report-2026-07-19.md), [07-26](../../reports/weekly-report-2026-07-26.md), [07-27](../../reports/weekly-report-2026-08-02.md), [08-03](../../reports/weekly-report-2026-08-09.md), [08-10](../../reports/weekly-report-2026-08-16.md), [08-17](../../reports/weekly-report-2026-08-23.md), [08-24](../../reports/weekly-report-2026-08-30.md), [08-31](../../reports/weekly-report-2026-09-06.md), [09-21](../../reports/weekly-report-2026-09-27.md), [09-28](../../reports/weekly-report-2026-10-04.md), [10-05](../../reports/weekly-report-2026-10-11.md), [10-12](../../reports/weekly-report-2026-10-18.md), [10-19](../../reports/weekly-report-2026-10-25.md), [11-01](../../reports/weekly-report-2026-11-01.md), [11-02](../../reports/weekly-report-2026-11-08.md), [11-09](../../reports/weekly-report-2026-11-15.md), [11-16](../../reports/weekly-report-2026-11-22.md), [11-23](../../reports/weekly-report-2026-11-29.md), [11-30](../../reports/weekly-report-2026-12-06.md), [12-07](../../reports/weekly-report-2026-12-13.md)
+[04-19](../../reports/weekly-report-2026-04-19.md), [04-26](../../reports/weekly-report-2026-04-26.md), [05-03](../../reports/weekly-report-2026-05-03.md), [05-10](../../reports/weekly-report-2026-05-10.md), [05-24](../../reports/weekly-report-2026-05-24.md), [05-31](../../reports/weekly-report-2026-05-31.md), [06-07](../../reports/weekly-report-2026-06-07.md), [06-14](../../reports/weekly-report-2026-06-14.md), [06-21](../../reports/weekly-report-2026-06-21.md), [07-05](../../reports/weekly-report-2026-07-05.md), [07-12](../../reports/weekly-report-2026-07-12.md), [07-19](../../reports/weekly-report-2026-07-19.md), [07-26](../../reports/weekly-report-2026-07-26.md), [07-27](../../reports/weekly-report-2026-08-02.md), [08-03](../../reports/weekly-report-2026-08-09.md), [08-10](../../reports/weekly-report-2026-08-16.md), [08-17](../../reports/weekly-report-2026-08-23.md), [08-24](../../reports/weekly-report-2026-08-30.md), [08-31](../../reports/weekly-report-2026-09-06.md), [09-21](../../reports/weekly-report-2026-09-27.md), [09-28](../../reports/weekly-report-2026-10-04.md), [10-05](../../reports/weekly-report-2026-10-11.md), [10-12](../../reports/weekly-report-2026-10-18.md), [10-19](../../reports/weekly-report-2026-10-25.md), [11-01](../../reports/weekly-report-2026-11-01.md), [11-02](../../reports/weekly-report-2026-11-08.md), [11-09](../../reports/weekly-report-2026-11-15.md), [11-16](../../reports/weekly-report-2026-11-22.md), [11-23](../../reports/weekly-report-2026-11-29.md), [11-30](../../reports/weekly-report-2026-12-06.md), [12-07](../../reports/weekly-report-2026-12-13.md), [12-14](../../reports/weekly-report-2026-12-20.md)

@@ -24,6 +24,7 @@ mk → [cv](cv.md), dais → jevon → [jevons](jevons.md), targets →
 - [marcelocantos/csp](csp.md) — C++ CSP concurrency library: M:N scheduler, channels, HTTP and QUIC stacks, TLA+ models
 - [marcelocantos/pigeon](pigeon.md) — end-to-end encrypted relay with AEAD channels, QUIC transport, and five-language codegen; Android over JNI (11-01)
 - [marcelocantos/gouml](gouml.md) — mechanical Java-to-Go transpiler for PlantUML with a Java-semantics runtime and a parity gate
+- [marcelocantos/jago](jago.md) — Spring Boot to Go transpiler that converts Spring abstractions onto a Go runtime and checks converted code against the JVM
 - [marcelocantos/sqlpipe](sqlpipe.md) — bidirectional SQLite replication with a TLA+-verified protocol and a predicate bytecode VM
 - [marcelocantos/sqldeep](sqldeep.md) — SQL transpiler with FROM-first syntax and four-language bindings
 - [marcelocantos/sqlift](sqlift.md) — schema migration in C and Go with cross-language verification
@@ -137,5 +138,4 @@ second.
 - marcelocantos/t3-plugins — collection of T3 Code plugins with an agent-focused authoring guide
 - marcelocantos/logitech-plugins — Logitech Creative Console plugins for the Loadmon dashboard and a live T3 usage key
 - canticode/dropship — preview admin console extracted from Stock Cars, with protocol v1 signed commands, tenants and entitlements
-- marcelocantos/jago — Spring Boot to Go transpiler that converts Spring abstractions onto a Go runtime and checks converted operations against the JVM
 - marcelocantos/sprig — copy-on-write workspace cloning that rejects a clonefile result that is not a shared clone

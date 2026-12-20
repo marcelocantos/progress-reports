@@ -25,12 +25,12 @@ In December the port reached its fidelity target: 🎯T1.4 was achieved after JL
 
 | Metric | Value |
 |--------|-------|
-| Weeks active | 6 |
-| Commits | 427 |
+| Weeks active | 7 |
+| Commits | 431 |
 | Human attention | ~3–5 h in the latest week |
 | Traditional equivalent | ~1.0–1.7 months in the latest week |
 | Multiplier | not broken out beyond the weekly tables |
 
 ## Weekly reports
 
-[11-02](../../reports/weekly-report-2026-11-08.md), [11-09](../../reports/weekly-report-2026-11-15.md), [11-16](../../reports/weekly-report-2026-11-22.md), [11-23](../../reports/weekly-report-2026-11-29.md), [11-30](../../reports/weekly-report-2026-12-06.md), [12-07](../../reports/weekly-report-2026-12-13.md)
+[11-02](../../reports/weekly-report-2026-11-08.md), [11-09](../../reports/weekly-report-2026-11-15.md), [11-16](../../reports/weekly-report-2026-11-22.md), [11-23](../../reports/weekly-report-2026-11-29.md), [11-30](../../reports/weekly-report-2026-12-06.md), [12-07](../../reports/weekly-report-2026-12-13.md), [12-14](../../reports/weekly-report-2026-12-20.md)

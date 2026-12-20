@@ -17,6 +17,7 @@ Then the project was **renamed to cv**, and its first major feature under the ne
 - **ccache through the standard library** — one wrapper in `std` gives the whole C/C++ fleet a shared cache, worth ~30–50% on warm rebuilds and 2–4× on the first clean build of the day. ([2026-05-03](../../reports/weekly-report-2026-05-03.md))
 - **Renamed cv, and discovered dependencies land** — v0.9.0's hard/soft edge model with self-healing vanished-dependency semantics, symmetric output discovery, scan nodes and Linux `strace` tracing, with 37 new tests. ([2026-05-31](../../reports/weekly-report-2026-05-31.md))
 - **Rename completed in v0.10.0** — `.mk` → `.cv` stdlib extensions and the identifier sweep converge, and the stray binary committed mid-rename is removed. ([2026-06-07](../../reports/weekly-report-2026-06-07.md))
+- **Committed, ratcheting baselines** — runs measured against committed floors, never forecasts, plus capacity drains that stop small jobs starving a waiting head (v0.26.0–v0.31.0). ([12-14](../../reports/weekly-report-2026-12-20.md))
 
 ## Standouts
 
@@ -29,12 +30,12 @@ Then the project was **renamed to cv**, and its first major feature under the ne
 
 | Metric | Value |
 |--------|-------|
-| Weeks active | 9 |
-| Commits | ~121 |
+| Weeks active | 10 |
+| Commits | ~193 |
 | Human attention | ~5–10 h |
 | Traditional equivalent | ~2.3–3.5 months |
 | Multiplier | ~20–95× |
 
 ## Weekly reports
 
-[02-22](../../reports/weekly-report-2026-02-22.md), [03-01](../../reports/weekly-report-2026-03-01.md), [04-19](../../reports/weekly-report-2026-04-19.md), [04-26](../../reports/weekly-report-2026-04-26.md), [05-03](../../reports/weekly-report-2026-05-03.md), [05-31](../../reports/weekly-report-2026-05-31.md), [06-07](../../reports/weekly-report-2026-06-07.md), [11-30](../../reports/weekly-report-2026-12-06.md), [12-07](../../reports/weekly-report-2026-12-13.md)
+[02-22](../../reports/weekly-report-2026-02-22.md), [03-01](../../reports/weekly-report-2026-03-01.md), [04-19](../../reports/weekly-report-2026-04-19.md), [04-26](../../reports/weekly-report-2026-04-26.md), [05-03](../../reports/weekly-report-2026-05-03.md), [05-31](../../reports/weekly-report-2026-05-31.md), [06-07](../../reports/weekly-report-2026-06-07.md), [11-30](../../reports/weekly-report-2026-12-06.md), [12-07](../../reports/weekly-report-2026-12-13.md), [12-14](../../reports/weekly-report-2026-12-20.md)

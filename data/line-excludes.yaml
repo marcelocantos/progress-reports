@@ -137,6 +137,10 @@ repos:
     - pilots/*/reports/**
     - corpus/**/reference/**
     - packs/models/jdk-coverage.tsv
+    # Recorded measurement dumps, replay reports and generated try reports.
+    - pilots/*/measurements/**
+    - corpus/**/reports/**
+    - docs/try/**
 
   # Pinned third-party language corpora (Postgres regress, W3C xmlts, CLDR,
   # JUnit POM, CPython, CommonMark, gcc testsuite snippets). Not authored.
